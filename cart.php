@@ -145,7 +145,7 @@ if (isset($_POST['placeorder'])) {
 
 							?>
 									<td>
-										<img src="admin/itemimages/<?php echo $row['Image'] ?>" width="100" height="80" alt="<?php echo $row['ItemName'] ?>">
+										<img src="admin/itemimages/<?php echo $row['Image'] ?>" width="150" height="150" alt="<?php echo $row['ItemName'] ?>">
 									</td>
 									<td><?php echo $row['ItemName'] ?></td>
 									<td>₹<?php echo $total = $row['ItemPrice']; ?></td>

@@ -25,8 +25,8 @@ if (strlen($_SESSION['fosuid'] == 0)) {
         $result = mysqli_multi_query($con, $query);
         if ($result) {
 
-            echo '<script>alert("Your order placed successfully. Order number is "+"' . $orderno . '")</script>';
-            echo "<script>window.location.href='my-order.php'</script>";
+            echo '<script>alert("Your order placed successfully. Order number is ' . $orderno . '")</script>';
+            echo "<script>window.location.href='receipt.php?ordernumber=" . $orderno . "'</script>";
         }
     }
     $userid = $_SESSION['fosuid'];
@@ -128,8 +128,8 @@ if (strlen($_SESSION['fosuid'] == 0)) {
                                     <label for="city">Town / City *</label>
                                     <input type="text" name="city" placeholder="City" class="form-control" equired="true">
                                 </div>
-                                
-                               
+
+
 
                         </div>
                     </div>
@@ -189,7 +189,7 @@ if (strlen($_SESSION['fosuid'] == 0)) {
                                     </div>
                                 </div>
                                 <button type="submit" value="submit" name="placeorder" class="btn pest_btn">place order</button></form>
-                                
+
                             </div>
                         </div>
                     </div>
