@@ -11,7 +11,7 @@ if (strlen($_SESSION['fosuid']) == 0) {
 		$rid = intval($_GET['delid']);
 		$query = mysqli_query($con, "DELETE FROM tblorders WHERE ID='$rid'");
 		if ($query) {
-			$message = "✅ Cake removed from your cart successfully.";
+			$message = "✅ Cake removed from cart successfully.";
 		} else {
 			$message = "❌ Failed to remove the cake. Please try again.";
 		}
